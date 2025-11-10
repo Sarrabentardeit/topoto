@@ -1,0 +1,39 @@
+# Dépendances
+/vendor/
+node_modules/
+
+# Fichiers générés par Symfony
+/var/
+/var/cache/
+/var/log/
+/var/sessions/
+
+# Fichiers de configuration locaux
+.env
+.env.local
+.env.*.local
+.env.test.local
+
+# Fichiers spécifiques à PHPUnit
+.phpunit.result.cache
+
+# Fichiers spécifiques à PHP-CS-Fixer
+.php_cs.cache
+
+# Fichiers spécifiques à Composer
+composer.lock
+
+# Fichiers spécifiques à npm/yarn
+package-lock.json
+yarn.lock
+
+# Fichiers IDE
+.idea/
+*.iml
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Export de base de données
+carservice.sql
